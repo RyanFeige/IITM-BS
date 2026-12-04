@@ -1,1 +1,1 @@
-# IITM-BS
+Detailed Notes and Assignments.
