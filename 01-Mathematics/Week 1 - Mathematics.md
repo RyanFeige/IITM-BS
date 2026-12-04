@@ -153,7 +153,7 @@ $$19 \div 5 = 3 \text{ whole units and } \frac{4}{5} = \frac{19}{5}$$
 
 ### 2. Definition of Rational Numbers ($\mathbb{Q}$)
 The symbol $\mathbb{Q}$ stands for **Quotient**:
-$${\mathbb{Q} = \left\{ \frac{p}{q} \;\middle|\; p, q \in \mathbb{Z}, \; q \neq 0 \right\}}$$
+${\mathbb{Q} = \left\{ \frac{p}{q} \;\middle|\; p, q \in \mathbb{Z}, \; q \neq 0 \right\}}$
 * $p$ is the **numerator** (an integer).
 * $q$ is the **denominator** (cannot be $0$ because division by zero is mathematically undefined).
 
